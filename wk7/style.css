@@ -3,7 +3,7 @@
   justify-content: space-between;
   align-items: center;
   padding: 20px 40px;
-  background: #222;
+  background: #2d313b;
   color: white;
 }
 
@@ -11,7 +11,7 @@
   margin: 0;
 }
 .site-header nav a {
-  color: white;
+  color: rgb(231, 231, 240);
   text-decoration: none;
   margin-left: 20px;
 }
@@ -59,7 +59,7 @@
   overflow: hidden;
   border-radius: 15px;
   box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-  background: white;
+  background: rgb(187, 184, 184);
 }
 .menu-card img {
   width: 100%;
@@ -86,7 +86,7 @@
   border-radius: 12px;
 }
 .footer {
-  background: #222;
+  background: #2d313b;
   color: white;
   text-align: center;
   padding: 30px 20px;
