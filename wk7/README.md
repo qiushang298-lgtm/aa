@@ -6,7 +6,7 @@
 
 ## 2. 本週成品截圖
 
-![alt text](image.png)
+![alt text](image-1.png)
 
 ## 3. 本週個人化修改（我改了哪裡？）
 
